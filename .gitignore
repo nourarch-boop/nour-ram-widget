@@ -1,0 +1,5 @@
+/build/
+/src/widget-msi/
+/src/*.exe
+/src/orbit-check-settings.xml
+/src/orbit-native-preview.png
